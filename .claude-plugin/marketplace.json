@@ -2,8 +2,8 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "waybetterui",
   "metadata": {
-    "description": "Production-Safe Landing Page Standard for AI coding agents.",
-    "version": "1.0.0"
+    "description": "Production-Safe Web UI & Landing Page Skill Suite for AI coding agents.",
+    "version": "1.1.0"
   },
   "owner": {
     "name": "waybetterui",
@@ -12,14 +12,23 @@
   "plugins": [
     {
       "name": "waybetterui",
-      "description": "Production-Safe Landing Page Standard. Enforces pre-flight intake, anti-slop markup restrictions, local assets, consent compliance, and verified llms.txt UI sourcing.",
-      "version": "1.0.0",
+      "description": "Multi-command Web UI suite: Production-Safe Landing Page Standard, enhance-ui, build-ui, audit-ui, fix-layout, fix-animation, anti-slop, and check-legal with verified llms.txt UI kit sourcing.",
+      "version": "1.1.0",
       "author": {
         "name": "waybetterui",
         "url": "https://github.com/waybetterui"
       },
       "source": "./",
-      "skills": ["./skills/waybetterui"],
+      "skills": [
+        "./skills/waybetterui",
+        "./skills/enhance-ui",
+        "./skills/build-ui",
+        "./skills/audit-ui",
+        "./skills/fix-layout",
+        "./skills/fix-animation",
+        "./skills/anti-slop",
+        "./skills/check-legal"
+      ],
       "category": "design",
       "homepage": "https://github.com/waybetterui/waybetterui",
       "repository": "https://github.com/waybetterui/waybetterui",

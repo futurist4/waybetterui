@@ -1,7 +1,7 @@
 {
   "name": "waybetterui",
-  "description": "Production-Safe Landing Page Standard. Enforces legal/privacy pre-flight checks, zero-slop UI markup restrictions, balanced spacing, and verified llms.txt UI kit sourcing.",
-  "version": "1.0.0",
+  "description": "Production-Safe Web UI & Landing Page Skill Suite. Includes waybetterui, enhance-ui, build-ui, audit-ui, fix-layout, fix-animation, anti-slop, and check-legal with llms.txt UI sourcing.",
+  "version": "1.1.0",
   "author": {
     "name": "waybetterui",
     "url": "https://github.com/waybetterui"
