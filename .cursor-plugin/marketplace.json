@@ -1,0 +1,15 @@
+{
+  "name": "waybetterui",
+  "owner": {
+    "name": "waybetterui"
+  },
+  "metadata": {
+    "description": "Production-Safe Landing Page Standard for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "waybetterui",
+      "source": "./"
+    }
+  ]
+}

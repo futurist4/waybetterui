@@ -5,6 +5,7 @@ description: >-
   or auditing any commercial landing page, UI component, form, cookie banner, or
   legal footer disclosure, actively sourcing stack-matched components from verified
   llms.txt UI references.
+license: Apache-2.0
 ---
 
 # Production-Safe Landing Page Standard

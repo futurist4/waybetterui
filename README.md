@@ -32,8 +32,23 @@ To target the skill explicitly:
 npx skills add waybetterui/waybetterui --skill waybetterui
 ```
 
-For manual installation, copy `skills/waybetterui/` into `.agents/skills/waybetterui/` in your project.
+### Claude Code Plugin / Marketplace
+
+```text
+/plugin marketplace add waybetterui/waybetterui
+/plugin install waybetterui@waybetterui
+```
+
+### Multi-Agent Discovery
+
+This repository includes ready-to-use agent manifests (`.claude-plugin`, `.cursor-plugin`, `.codex-plugin`, `AGENTS.md`, `CLAUDE.md`) and synchronized skill directories for **Antigravity** (`.agent/skills`), **Universal / Codex** (`.agents/skills`, `.codex/skills`), **Claude Code** (`.claude/skills`), **Cursor** (`.cursor/skills`), **Gemini CLI** (`.gemini/skills`), **GitHub Copilot** (`.github/skills`), **Windsurf** (`.windsurf/skills`), **Kiro**, **OpenCode**, **Qoder**, **Rovo Dev**, **Trae**, **Trae China**, **Veto**, **Mistral Vibe**, **Devin**, **Hermes**, **Pi**, **Oh My Pi**, and **DeepSeek Harness**.
+
+For manual installation, copy `skills/waybetterui/` into your agent's skills directory (for example `.agents/skills/waybetterui/`).
 
 Read the complete specification in [STANDARD.md](STANDARD.md).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE) ([http://www.apache.org/licenses/](http://www.apache.org/licenses/)).
 
 ![waybetterui - Production-Safe Landing Page Standard](.github/banner.jpg)

@@ -1,0 +1,23 @@
+{
+  "name": "waybetterui",
+  "description": "Production-Safe Landing Page Standard. Enforces legal/privacy pre-flight checks, zero-slop UI markup restrictions, balanced spacing, and verified llms.txt UI kit sourcing.",
+  "version": "1.0.0",
+  "author": {
+    "name": "waybetterui",
+    "url": "https://github.com/waybetterui"
+  },
+  "homepage": "https://github.com/waybetterui/waybetterui",
+  "repository": "https://github.com/waybetterui/waybetterui",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop",
+    "frontend",
+    "ui",
+    "accessibility"
+  ],
+  "skills": "./.claude/skills/"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "waybetterui",
+  "version": "1.0.0",
+  "description": "Production-Safe Landing Page Standard for AI coding agents.",
+  "author": {
+    "name": "waybetterui"
+  },
+  "homepage": "https://github.com/waybetterui/waybetterui",
+  "repository": "https://github.com/waybetterui/waybetterui",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "skills": "./skills/"
+}

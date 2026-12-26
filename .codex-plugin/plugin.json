@@ -1,0 +1,33 @@
+{
+  "name": "waybetterui",
+  "version": "1.0.0",
+  "description": "Production-Safe Landing Page Standard for AI coding agents.",
+  "author": {
+    "name": "waybetterui",
+    "url": "https://github.com/waybetterui"
+  },
+  "homepage": "https://github.com/waybetterui/waybetterui",
+  "repository": "https://github.com/waybetterui/waybetterui",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WayBetterUI",
+    "shortDescription": "Production-safe, anti-slop landing page and frontend standard.",
+    "longDescription": "Enforces the Production-Safe Landing Page Standard before generating, scaffolding, or auditing any commercial landing page, UI component, form, cookie banner, or legal footer disclosure.",
+    "developerName": "waybetterui",
+    "category": "Design",
+    "websiteURL": "https://github.com/waybetterui/waybetterui",
+    "defaultPrompt": [
+      "Audit this landing page against the Production-Safe Landing Page Standard.",
+      "Remove AI-slop markup and telemetry clutter while preserving brand content.",
+      "Scaffold a compliant commercial landing page using verified llms.txt UI sources."
+    ]
+  }
+}

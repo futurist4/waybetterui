@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "waybetterui",
+  "metadata": {
+    "description": "Production-Safe Landing Page Standard for AI coding agents.",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "waybetterui",
+    "url": "https://github.com/waybetterui"
+  },
+  "plugins": [
+    {
+      "name": "waybetterui",
+      "description": "Production-Safe Landing Page Standard. Enforces pre-flight intake, anti-slop markup restrictions, local assets, consent compliance, and verified llms.txt UI sourcing.",
+      "version": "1.0.0",
+      "author": {
+        "name": "waybetterui",
+        "url": "https://github.com/waybetterui"
+      },
+      "source": "./",
+      "skills": ["./skills/waybetterui"],
+      "category": "design",
+      "homepage": "https://github.com/waybetterui/waybetterui",
+      "repository": "https://github.com/waybetterui/waybetterui",
+      "license": "Apache-2.0",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop",
+        "frontend",
+        "ui"
+      ]
+    }
+  ]
+}
