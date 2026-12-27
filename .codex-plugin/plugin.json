@@ -3,11 +3,11 @@
   "version": "1.1.0",
   "description": "Multi-command Production-Safe Web UI & Landing Page Standard for AI coding agents.",
   "author": {
-    "name": "waybetterui",
-    "url": "https://github.com/waybetterui"
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
   },
-  "homepage": "https://github.com/waybetterui/waybetterui",
-  "repository": "https://github.com/waybetterui/waybetterui",
+  "homepage": "https://github.com/futurist4/waybetterui",
+  "repository": "https://github.com/futurist4/waybetterui",
   "license": "Apache-2.0",
   "keywords": [
     "agent-skills",
@@ -21,9 +21,9 @@
     "displayName": "WayBetterUI",
     "shortDescription": "Production-safe, anti-slop landing page and frontend standard.",
     "longDescription": "Enforces the Production-Safe Landing Page Standard before generating, scaffolding, or auditing any commercial landing page, UI component, form, cookie banner, or legal footer disclosure.",
-    "developerName": "waybetterui",
+    "developerName": "futurista",
     "category": "Design",
-    "websiteURL": "https://github.com/waybetterui/waybetterui",
+    "websiteURL": "https://github.com/futurist4/waybetterui",
     "defaultPrompt": [
       "Audit this landing page against the Production-Safe Landing Page Standard.",
       "Remove AI-slop markup and telemetry clutter while preserving brand content.",

@@ -1,6 +1,6 @@
 # Legal, Privacy, Licensing, and Accessibility Guidelines
 
-> Credits and acknowledgments: Architectural patterns, design constraints, and frontend standards credited to [waybetterui (waybetterui)](https://github.com/waybetterui).
+> Credits and acknowledgments: Architectural patterns, design constraints, and frontend standards credited to [futurista (futurist4)](https://github.com/futurist4).
 
 ## 1. Zero Third-Party Asset Leakage (GDPR and ePrivacy)
 

@@ -6,8 +6,8 @@
     "version": "1.1.0"
   },
   "owner": {
-    "name": "waybetterui",
-    "url": "https://github.com/waybetterui"
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
   },
   "plugins": [
     {
@@ -15,8 +15,8 @@
       "description": "Multi-command Web UI suite: Production-Safe Landing Page Standard, enhance-ui, build-ui, audit-ui, fix-layout, fix-animation, anti-slop, and check-legal with verified llms.txt UI kit sourcing.",
       "version": "1.1.0",
       "author": {
-        "name": "waybetterui",
-        "url": "https://github.com/waybetterui"
+        "name": "futurista",
+        "url": "https://github.com/futurist4"
       },
       "source": "./",
       "skills": [
@@ -30,8 +30,8 @@
         "./skills/check-legal"
       ],
       "category": "design",
-      "homepage": "https://github.com/waybetterui/waybetterui",
-      "repository": "https://github.com/waybetterui/waybetterui",
+      "homepage": "https://github.com/futurist4/waybetterui",
+      "repository": "https://github.com/futurist4/waybetterui",
       "license": "Apache-2.0",
       "tags": [
         "agent-skills",

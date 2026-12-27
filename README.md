@@ -1,6 +1,6 @@
 # Production Safe Landing Page & Web UI Standard (`waybetterui`)
 
-> Credits and acknowledgments: [waybetterui (waybetterui)](https://github.com/waybetterui)
+> Credits and acknowledgments: [futurista (futurist4)](https://github.com/futurist4)
 
 ## What this project is
 
@@ -24,20 +24,20 @@ A multi-command Web UI guardrail and craftsmanship suite for building, upgrading
 Install the full command suite directly from GitHub:
 
 ```bash
-npx skills add waybetterui/waybetterui
+npx skills add futurist4/waybetterui
 ```
 
 Or install a single command:
 
 ```bash
-npx skills add waybetterui/waybetterui --skill enhance-ui
-npx skills add waybetterui/waybetterui --skill audit-ui
+npx skills add futurist4/waybetterui --skill enhance-ui
+npx skills add futurist4/waybetterui --skill audit-ui
 ```
 
 ### Claude Code Plugin / Marketplace
 
 ```text
-/plugin marketplace add waybetterui/waybetterui
+/plugin marketplace add futurist4/waybetterui
 /plugin install waybetterui@waybetterui
 ```
 
