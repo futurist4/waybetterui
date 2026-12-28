@@ -20,8 +20,8 @@ Upgrade an existing web interface into a cohesive, production-grade product surf
 
 1. Read `package.json`, layout files, stylesheets, and target components to identify the exact frontend stack (`React`, `Next.js`, `Vue`, `Nuxt`, `Svelte`, `Astro`, `Tailwind`, or plain HTML/CSS/JS), existing design tokens, and surface mode (**Persuade** marketing vs. **Operate** product UI vs. **Read** docs).
 2. Open [Login-Free UI Kit Sources](./references/ui-sources.md) **before writing or editing any UI code**.
-3. Pick the verified `llms.txt` index matching the project stack (`shadcn/ui`, `Mantine`, `Base UI`, `Nuxt UI`, `shadcn-svelte`, `HyperUI`, `daisyUI`, `Tabler`, `Carbon`, `Magic UI`, `Aceternity UI`, `React Bits`), read its `llms.txt` index first, and inspect only the targeted component or motion primitives needed.
-4. Check licensing (`MIT` preferred; flag `Commons Clause` or custom terms) and strip any prohibited decorative markup, remote CDN links, or infinite idle animations before adapting code.
+3. Pick the verified `llms.txt` index matching the project stack (`shadcn/ui`, `Mantine`, `Base UI`, `Nuxt UI`, `shadcn-svelte`, `HyperUI`, `daisyUI`, `Tabler`, `Carbon`, `Magic UI`, `Aceternity UI`, `React Bits`), read its `llms.txt` index first, and inspect only the targeted component or motion primitives needed; for vanilla JS motion, consult the curated vanilla JS animation libraries (`GSAP`, `Anime.js`, `Motion`, `Three.js` / `PixiJS`, `Lax.js`, or the native `Web Animations API`) and their agent references in `ui-sources.md`.
+4. Check licensing (`MIT` preferred; flag `Commons Clause`, `GSAP` proprietary terms, or custom terms) and strip any prohibited decorative markup, remote CDN links (download and serve any JS library locally from the project instead of importing from a public CDN), or infinite idle animations before adapting code.
 5. Preserve existing factual copy, routes, and business requirements; ask before altering factual claims or product promises.
 
 ## 1. Upgrade in Strict Architectural Order

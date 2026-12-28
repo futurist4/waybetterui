@@ -19,7 +19,7 @@ Make web navigation, overlays, and state transitions feel immediate, physical, a
 ## 1. Consult Standards and `llms.txt` Motion Sources
 
 1. Read [Animated Navigation and Bespoke Motion](./references/navigation-and-motion.md) and [AI Design Cliché Ban](./references/ai-cliche-and-emoji-policy.md).
-2. If adopting animation components (`React`, `Next.js`, `Tailwind`, `Vue`, `Svelte`), check [Login-Free UI Kit Sources](./references/ui-sources.md) (`Magic UI`, `Aceternity UI`, `React Bits`, `Animata`, `Base UI`) via `llms.txt` first and verify licensing and zero remote CDN dependencies.
+2. If adopting animation components or libraries (`React`, `Next.js`, `Tailwind`, `Vue`, `Svelte`, or vanilla JS), check [Login-Free UI Kit Sources](./references/ui-sources.md) (`Magic UI`, `Aceternity UI`, `React Bits`, `Animata`, `Base UI`, plus vanilla JS `GSAP`, `Anime.js`, `Motion`, `Three.js` / `PixiJS`, `Lax.js`, and the native `Web Animations API`) via `llms.txt` or agent references first, verify licensing, and download/bundle any chosen library locally with zero public CDN dependencies.
 
 ## 2. Targeted Navigation and Motion Fixes
 

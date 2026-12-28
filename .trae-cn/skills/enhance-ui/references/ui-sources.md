@@ -23,7 +23,8 @@ Curated reference of UI component libraries and block collections that can be in
 | Frameworkless Tailwind | [daisyUI](https://daisyui.com/llms.txt) | [Preline UI](https://preline.co/blocks/) |
 | Enterprise Design System | [Carbon](https://carbondesignsystem.com/llms.txt) | [Tabler](https://docs.tabler.io/llms.txt) |
 | Headless React (Custom Styling) | [Base UI](https://base-ui.com/llms.txt) | Radix UI |
-| Animations and Motion | [Aceternity UI](https://ui.aceternity.com/llms.txt) | [Magic UI](https://magicui.design/llms.txt), [React Bits](https://reactbits.dev/llms.txt) |
+| Animations and Motion (React) | [Aceternity UI](https://ui.aceternity.com/llms.txt) | [Magic UI](https://magicui.design/llms.txt), [React Bits](https://reactbits.dev/llms.txt) |
+| Animations and Motion (Vanilla JS) | [GSAP](https://gsap.com/), [Motion](https://motion.dev/) | [Anime.js](https://animejs.com/) ([llms.txt](https://context7.com/aidan0x13/animejs-docs/llms.txt?tokens=10000)), Web Animations API |
 
 ## Tier 1: Agent-Readable Documentation (`llms.txt`)
 
@@ -92,6 +93,32 @@ HTML components work directly inside Blade, Django, Rails, PHP, Astro, or static
 | [Animata](https://animata.design/) | Over 169 free open-source animated React components | Public site | [MIT](https://beui.dev/guides/best-react-animation-libraries-2027) |
 | [Animate UI](https://snapcn.dev/best-shadcn-animation-libraries) | Animated app components on headless Radix and Base UI primitives ([overview](https://keyframery.com/blog/best-animated-shadcn-libraries)) | Public site | MIT + Commons Clause ([details](https://snapcn.dev/best-shadcn-animation-libraries)) |
 
+### Vanilla JS Animation Libraries
+
+| Library | Best Used For | License |
+|---|---|---|
+| [GSAP](https://gsap.com/) | Timelines, scroll choreography, SVG, and pinned sections with ScrollTrigger; works everywhere and all plugins are free | Free, proprietary non-open-source license |
+| [Anime.js](https://animejs.com/) | Lightweight, modular animations for DOM, SVG, attributes, and JS objects, with stagger | MIT |
+| [Motion](https://motion.dev/) (formerly Framer Motion) | Vanilla JS API with `animate`, `stagger`, `inView`, `hover`, and `press` | MIT |
+| Three.js / PixiJS | 3D scenes and canvas rendering | – |
+| Lax.js | Scroll-driven animations in vanilla JS | – |
+| Web Animations API | Native browser animation API, requiring no external library | – |
+
+#### Selection Guide
+
+- **GSAP:** Scroll storytelling and complex timelines. Recommended default across most comparisons.
+- **Anime.js:** Small effects and SVG animations with minimal code.
+- **Motion:** Micro-interactions and app-style interface animations.
+- **Three.js / PixiJS, Lax.js, Web Animations API:** Use Three.js or PixiJS for 3D and canvas scenes, Lax.js for scroll-driven vanilla JS effects, and the native Web Animations API when zero external dependencies are needed.
+
+#### Agent Documentation and Registration References
+
+- **Anime.js agent docs:** Context7 publishes an [`llms.txt`](https://context7.com/aidan0x13/animejs-docs/llms.txt?tokens=10000) index with stagger and playback examples.
+- **GSAP plugin setup:** The [`greensock/gsap-skills`](https://zread.ai/greensock/gsap-skills/15-plugin-registration-and-licensing) guide explains how to register plugins in vanilla JS using ES Modules or CDN patterns.
+- **Library choice matrix:** [`web-animation-skill`](https://github.com/yuzhang-ai/web-animation-skill/blob/master/rules/choosing-library.md) provides a decision matrix that includes Motion ESM imports.
+
+> **Local Hosting Rule:** Per `waybetterui` asset rules, replace public CDN imports with local assets. Even when upstream docs show CDN snippets, download or bundle the library locally and serve it from your project instead of importing from a CDN.
+
 ## Excluded Sources
 
 Do not rely on sources where automated retrieval fails or terms prohibit usage:
@@ -104,9 +131,10 @@ Do not rely on sources where automated retrieval fails or terms prohibit usage:
 
 ## Licensing Rules
 
-1. **MIT** (shadcn/ui, Mantine, Tabler, Nuxt UI, Magic UI, Animata, Base UI): Free to copy, modify, and use commercially while retaining the license notice. Safest default for commercial client work ([license comparison](https://snapcn.dev/best-shadcn-animation-libraries), [React licenses](https://adminlte.io/blog/react-ui-frameworks/)).
+1. **MIT** (shadcn/ui, Mantine, Tabler, Nuxt UI, Magic UI, Animata, Base UI, Anime.js, Motion): Free to copy, modify, and use commercially while retaining the license notice. Safest default for commercial client work ([license comparison](https://snapcn.dev/best-shadcn-animation-libraries), [React licenses](https://adminlte.io/blog/react-ui-frameworks/)).
 2. **MIT + Commons Clause** (React Bits, Animate UI): Allowed in products, prohibited from reselling or redistributing components as a library ([details](https://snapcn.dev/best-shadcn-animation-libraries)).
 3. **Custom License or Apache-2.0** (Aceternity UI, Carbon, HeroUI): Free to use inside projects, with Apache-2.0 attribution obligations or Aceternity's non-redistribution rule.
+4. **Proprietary Free-Use License (GSAP):** Free to use (including all plugins), governed by GreenSock's own non-open-source license; review terms when shipping commercial products or redistributable templates.
 
 For commercial or redistributable projects, prefer MIT sources and explicitly flag any code adapted from Commons Clause or custom-licensed kits.
 
@@ -117,6 +145,6 @@ For commercial or redistributable projects, prefer MIT sources and explicitly fl
 3. If the stack is not listed (for example Angular, Blade, Django, Rails, PHP, or static pages), adapt a pure HTML and CSS kit (`HyperUI`, `Flowbite`, `Tabler`, `Uiverse`, or free `Preline` blocks).
 4. **Enforce `waybetterui` compliance before shipping adapted code:**
    - Remove any prohibited decorative elements (pulse dots, badges, pill tags, chips, eyebrows, `//` markers, decorative dash dividers, or fake social proof).
-   - Replace remote fonts or public CDN imports with locally bundled assets.
+   - Replace remote fonts or public CDN imports (including JS animation libraries) with locally bundled assets served from the project.
    - Verify keyboard navigation, `4.5:1` / `3:1` color contrast, visible `:focus-visible` states, and clean responsiveness down to `360px` / `375px`.
    - Keep external visual inspiration galleries (Awwwards, Godly, Land-book) out of automated code lookups, as they require visual browsing rather than machine-readable component code.

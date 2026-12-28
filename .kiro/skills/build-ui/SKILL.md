@@ -31,7 +31,7 @@ If building an internal app view or prototype where legal/imprint details are ex
 
 ## 1. Establish Design Direction and Consult `ui-sources.md`
 
-1. Open [Login-Free UI Kit Sources](./references/ui-sources.md) and read the `llms.txt` index for the confirmed stack (`shadcn/ui`, `Mantine`, `Base UI`, `Nuxt UI`, `shadcn-svelte`, `HyperUI`, `daisyUI`, `Tabler`, `Magic UI`, `Aceternity UI`, `React Bits`).
+1. Open [Login-Free UI Kit Sources](./references/ui-sources.md) and read the `llms.txt` index for the confirmed stack (`shadcn/ui`, `Mantine`, `Base UI`, `Nuxt UI`, `shadcn-svelte`, `HyperUI`, `daisyUI`, `Tabler`, `Magic UI`, `Aceternity UI`, `React Bits`, or vanilla JS animation libraries such as `GSAP`, `Anime.js`, and `Motion` served locally without public CDNs).
 2. Lock the design system before coding: semantic palette (never cream-and-terracotta defaults, `#0B0B0B` acid-neon clones, or purple-blue aura blobs), intentional typography pairing (body measure `65ch–75ch`, display scale, `tabular-nums`), spacing scale, and single-method elevation per surface.
 3. Keep all markup strictly free of prohibited elements in [UI Markup Restrictions](./references/ui-markup-restrictions.md) and [AI Design Cliché Ban](./references/ai-cliche-and-emoji-policy.md).
 
